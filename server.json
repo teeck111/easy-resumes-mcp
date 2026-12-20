@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.teeck111/easy-resumes-mcp",
+  "title": "Easy Resumes",
+  "description": "Read resume versions, create non-destructive tailored resumes, and export LaTeX PDFs.",
+  "repository": {
+    "url": "https://github.com/teeck111/easy-resumes-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.easy-resumes.com/mcp/",
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nldpbxwszofkbzbmchrc.supabase.co/functions/v1/mcp"
+    }
+  ]
+}
