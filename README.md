@@ -1,8 +1,18 @@
 # easy-resumes-mcp
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/teeck111/easy-resumes-mcp/badges/score.svg)](https://glama.ai/mcp/servers/teeck111/easy-resumes-mcp)
+
 MCP server for [Easy Resumes](https://www.easy-resumes.com): let Claude, Cursor, Windsurf, VS Code, Gemini CLI, and Warp read your resume versions, create non-destructive tailored versions, and export compiled LaTeX PDFs.
 
-Full setup guide and example prompts: [easy-resumes.com/mcp/](https://www.easy-resumes.com/mcp/)
+Full setup guide and example prompts: [www.easy-resumes.com/mcp/](https://www.easy-resumes.com/mcp/)
+
+## Try and Inspect on Glama
+
+Browse the server's tools, check its quality score, or test it online in [Glama's MCP Inspector](https://glama.ai/mcp/servers/teeck111/easy-resumes-mcp):
+
+<a href="https://glama.ai/mcp/servers/teeck111/easy-resumes-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/teeck111/easy-resumes-mcp/card.svg" alt="Easy Resumes MCP server" />
+</a>
 
 ## Option 1: Remote HTTP Server (OAuth, No Install)
 
@@ -44,7 +54,7 @@ No manual install needed. Add this to your AI tool's MCP config (requires Node.j
 }
 ```
 
-Use your Easy Resumes account credentials. Do not have one yet? Sign up free at [easy-resumes.com](https://www.easy-resumes.com).
+Use your Easy Resumes account credentials. Do not have one yet? Sign up free at [www.easy-resumes.com](https://www.easy-resumes.com).
 
 ## Config Locations by Tool
 
