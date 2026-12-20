@@ -1,0 +1,53 @@
+{
+  "name": "easy-resumes-mcp",
+  "version": "1.1.0",
+  "description": "MCP server for Easy Resumes: let AI assistants read versions, create tailored resumes, and export LaTeX PDFs",
+  "homepage": "https://easy-resumes.com/mcp/",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "easy-resumes-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "resume",
+    "latex",
+    "career",
+    "claude",
+    "cursor",
+    "ai",
+    "easy-resumes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/teeck111/easy-resumes-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/teeck111/easy-resumes-mcp/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@supabase/supabase-js": "^2.89.0",
+    "uuid": "^11.1.0",
+    "ws": "^8.20.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/uuid": "^10.0.0",
+    "@types/ws": "^8.18.1",
+    "typescript": "^5.8.0"
+  }
+}
